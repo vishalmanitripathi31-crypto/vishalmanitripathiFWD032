@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAU StayFinder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>SAU StayFinder</h1>
+        <p>Student Accommodation Portal</p>
+    </header>
+
+
+    <!-- NAVIGATION BAR -->
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pages/pgs.html">PGs</a>
+        <a href="pages/flats.html">Flats</a>
+        <a href="pages/contact.html">Contact</a>
+    </nav>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="home">
+
+        <h2>Welcome to SAU StayFinder</h2>
+
+        <p>
+            Find affordable PGs and flats near
+            South Asian University.
+        </p>
+
+        <h3>Find Your Accommodation</h3>
+
+        <input type="text" id="searchBox"
+        placeholder="Enter PG or Flat">
+
+        <br>
+
+        <button onclick="searchAccommodation()">
+            Search
+        </button>
+
+        <p id="result"></p>
+
+    </section>
+
+
+    <!-- ABOUT US SECTION -->
+
+    <section class="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            Helping SAU students find affordable
+            and comfortable accommodation.
+        </p>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+
+    <section class="services">
+
+        <h2>Our Services</h2>
+
+        <button onclick="showPG()">
+            PG Accommodation
+        </button>
+
+        <button onclick="showFlats()">
+            Flats
+        </button>
+
+        <p id="message"></p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 SAU StayFinder</p>
+
+        <p>South Asian University</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT FILE -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>

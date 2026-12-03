@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAU StayFinder | Flats</title>
+
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>SAU StayFinder</h1>
+        <p>Student Accommodation Portal</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="pgs.html">PGs</a>
+        <a href="flats.html">Flats</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- PAGE HEADING -->
+    <section class="home">
+        <h2>Available Flats</h2>
+        <p>
+            Find affordable flats near South Asian University.
+            Choose a flat according to your budget and requirements.
+        </p>
+    </section>
+
+    <!-- FILTER SECTION -->
+    <section class="filter">
+
+        <h2>Find Flats According to Your Budget</h2>
+
+        <select id="flatBudget">
+            <option value="all">All Budgets</option>
+            <option value="8000">Below ₹8,000</option>
+            <option value="12000">Below ₹12,000</option>
+            <option value="16000">Below ₹16,000</option>
+            <option value="20000">Below ₹20,000</option>
+        </select>
+
+        <select id="flatType">
+            <option value="all">All BHK Types</option>
+            <option value="1BHK">1BHK</option>
+            <option value="2BHK">2BHK</option>
+            <option value="3BHK">3BHK</option>
+        </select>
+
+        <button onclick="filterFlats()">Apply Filter</button>
+
+        <p id="flatResult"></p>
+
+    </section>
+
+    <!-- FLAT LISTINGS -->
+    <section class="listings">
+
+        <!-- FLAT 1 -->
+        <div class="card flat-card"
+             data-rent="8000"
+             data-type="1BHK">
+
+            <h3>Sunrise Apartments</h3>
+
+            <p>Location: Rajpur Road</p>
+            <p>Flat Type: 1BHK</p>
+            <p>Rent: ₹8,000/month</p>
+            <p>Available Vacancies: 1</p>
+
+            <button onclick="enquire('Sunrise Apartments')">
+                Enquire Now
+            </button>
+
+        </div>
+
+        <!-- FLAT 2 -->
+        <div class="card flat-card"
+             data-rent="12000"
+             data-type="2BHK">
+
+            <h3>Green Residency</h3>
+
+            <p>Location: Gaushala Road</p>
+            <p>Flat Type: 2BHK</p>
+            <p>Rent: ₹12,000/month</p>
+            <p>Available Vacancies: 2</p>
+
+            <button onclick="enquire('Green Residency')">
+                Enquire Now
+            </button>
+
+        </div>
+
+        <!-- FLAT 3 -->
+        <div class="card flat-card"
+             data-rent="16000"
+             data-type="3BHK">
+
+            <h3>Comfort Homes</h3>
+
+            <p>Location: Rajpur Road</p>
+            <p>Flat Type: 3BHK</p>
+            <p>Rent: ₹16,000/month</p>
+            <p>Available Vacancies: 3</p>
+
+            <button onclick="enquire('Comfort Homes')">
+                Enquire Now
+            </button>
+
+        </div>
+
+        <!-- FLAT 4 -->
+        <div class="card flat-card"
+             data-rent="10000"
+             data-type="2BHK">
+
+            <h3>Student Homes</h3>
+
+            <p>Location: Gaushala Road</p>
+            <p>Flat Type: 2BHK</p>
+            <p>Rent: ₹10,000/month</p>
+            <p>Available Vacancies: 1</p>
+
+            <button onclick="enquire('Student Homes')">
+                Enquire Now
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 SAU StayFinder</p>
+        <p>South Asian University</p>
+    </footer>
+
+    <script src="pages.js"></script>
+
+</body>
+</html>

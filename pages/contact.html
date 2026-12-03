@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAU StayFinder | Contact</title>
+
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>SAU StayFinder</h1>
+        <p>Student Accommodation Portal</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="pgs.html">PGs</a>
+        <a href="flats.html">Flats</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- PAGE HEADING -->
+    <section class="home">
+        <h2>Contact Us</h2>
+        <p>
+            Have questions about accommodation?
+            We are here to help SAU students.
+        </p>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="contact-about">
+
+        <h2>About SAU StayFinder</h2>
+
+        <p>
+            SAU StayFinder is a student accommodation portal
+            designed to help South Asian University students
+            find affordable PGs and flats near the university.
+        </p>
+
+        <p>
+            Students can explore different accommodation
+            options, compare rents and check available vacancies.
+        </p>
+
+    </section>
+
+    <!-- CONTACT INFORMATION -->
+    <section class="contact-info">
+
+        <h2>Get In Touch</h2>
+
+        <div class="contact-details">
+
+            <div class="contact-card">
+                <h3>University</h3>
+                <p>South Asian University</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>Location</h3>
+                <p>Rajpur Road and Gaushala Road</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>Purpose</h3>
+                <p>Student Accommodation Assistance</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="contact-form-section">
+
+        <h2>Send Us an Enquiry</h2>
+
+        <form id="contactForm">
+
+            <label for="studentName">Your Name</label>
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter your name"
+                autocomplete="name"
+                maxlength="100"
+                required
+            >
+
+            <label for="studentEmail">Email Address</label>
+
+            <input
+                type="email"
+                id="studentEmail"
+                placeholder="Enter your email"
+                autocomplete="email"
+                maxlength="254"
+                required
+            >
+
+            <label for="studentMessage">Your Message</label>
+
+            <textarea
+                id="studentMessage"
+                rows="5"
+                placeholder="Write your enquiry here..."
+                maxlength="2000"
+                required
+            ></textarea>
+
+            <button type="submit" id="submitButton">
+                Submit Enquiry
+            </button>
+
+            <p id="contactResult" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 SAU StayFinder</p>
+        <p>South Asian University</p>
+    </footer>
+
+    <!-- SUPABASE LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- EXISTING JAVASCRIPT -->
+    <script src="pages.js"></script>
+
+    <!-- CONTACT FORM JAVASCRIPT -->
+    <script src="contact.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAU StayFinder | PG Accommodation</title>
+
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>SAU StayFinder</h1>
+        <p>Student Accommodation Portal</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="pgs.html">PGs</a>
+        <a href="flats.html">Flats</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- PAGE HEADING -->
+    <section class="home">
+        <h2>PG Accommodation</h2>
+        <p>
+            Find affordable paying guest accommodation
+            near South Asian University.
+        </p>
+    </section>
+
+    <!-- BUDGET FILTER -->
+    <section class="filter">
+        <h2>Find PG According to Your Budget</h2>
+
+        <select id="pgBudget">
+            <option value="all">All Budgets</option>
+            <option value="5000">Below ₹5,000</option>
+            <option value="8000">Below ₹8,000</option>
+            <option value="10000">Below ₹10,000</option>
+            <option value="12000">Below ₹12,000</option>
+        </select>
+
+        <button onclick="filterPG()">Apply Filter</button>
+        <p id="pgResult"></p>
+    </section>
+
+    <!-- PG LISTINGS -->
+    <section class="listings">
+
+        <div class="card" data-rent="5000">
+            <h3>Sunrise PG</h3>
+            <p>Location: Rajpur Road</p>
+            <p>Room: Double Sharing</p>
+            <p>Rent: ₹5,000/month</p>
+            <p>Available Seats: 2</p>
+            <button onclick="enquire('Sunrise PG')">
+                Enquire Now
+            </button>
+        </div>
+
+        <div class="card" data-rent="8000">
+            <h3>Green Valley PG</h3>
+            <p>Location: Rajpur Road</p>
+            <p>Room: Double Sharing</p>
+            <p>Rent: ₹8,000/month</p>
+            <p>Available Seats: 3</p>
+            <button onclick="enquire('Green Valley PG')">
+                Enquire Now
+            </button>
+        </div>
+
+        <div class="card" data-rent="10000">
+            <h3>Comfort Stay PG</h3>
+            <p>Location: Rajpur Road</p>
+            <p>Room: Single Sharing</p>
+            <p>Rent: ₹10,000/month</p>
+            <p>Available Seats: 1</p>
+            <button onclick="enquire('Comfort Stay PG')">
+                Enquire Now
+            </button>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 SAU StayFinder</p>
+        <p>South Asian University</p>
+    </footer>
+
+    <script src="pages.js"></script>
+
+</body>
+</html>
